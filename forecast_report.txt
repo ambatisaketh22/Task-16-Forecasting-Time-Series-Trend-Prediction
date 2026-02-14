@@ -1,0 +1,14 @@
+Task 16 – Time Series Forecasting
+
+Dataset Used: Store Item Demand Forecasting
+
+Steps Performed:
+- Converted date column
+- Aggregated monthly sales
+- Visualized trend
+- Applied Exponential Smoothing
+- Forecasted next 6 months
+- Calculated MAE and MAPE
+
+Conclusion:
+Model shows seasonal sales pattern and gives reliable short-term forecast.
